@@ -1,0 +1,9 @@
+method,count,size_mb_mean,size_mb_median,size_mb_max
+logreg,84,0.004,0.0039,0.004
+majority_prior,84,0.0003,0.0003,0.0003
+random_forest,84,184.5115,132.5127,540.9508
+xgb_calibrated,33,0.1758,0.1192,0.4854
+xgb_no_calibration,51,0.2263,0.1664,0.4899
+xgb_no_source_selection,51,0.2752,0.1686,0.4911
+xgb_noadapt,84,0.2356,0.166,0.4905
+xgb_source_selection_calibrated,51,0.2268,0.1668,0.4905

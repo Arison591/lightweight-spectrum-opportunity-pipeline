@@ -1,0 +1,9 @@
+method,runs,wall_s_mean,wall_s_median,size_mb_mean,size_mb_median,size_mb_max
+logreg,198,0.258,0.0,0.004,0.004,0.004
+majority_prior,197,269.345,0.0,0.0,0.0,0.0
+random_forest,198,3.328,3.0,184.511,132.513,540.951
+xgb_calibrated,90,0.733,0.0,0.176,0.119,0.485
+xgb_no_calibration,108,1.204,1.0,0.226,0.166,0.49
+xgb_no_source_selection,108,1.481,1.0,0.275,0.169,0.491
+xgb_noadapt,198,1.303,1.0,0.236,0.166,0.49
+xgb_source_selection_calibrated,108,1.148,1.0,0.227,0.167,0.491
